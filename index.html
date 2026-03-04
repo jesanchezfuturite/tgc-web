@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gou Club | Wild Seekers</title>
+
+    <!-- Meta tags for SEO & Brand -->
+    <meta name="description"
+        content="The Gou Club. Una plataforma para wild seekers. Viaja, conecta y transforma tu entorno a través de experiencias de impacto.">
+
+    <!-- Google Fonts as fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="img/TGC.webp" alt="The Gou Club Logo" class="brand-logo"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation" style="border-color: rgba(239, 239, 223, 0.5);">
+                <span class="navbar-toggler-icon"
+                    style="filter: invert(1) sepia(100%) saturate(0%) hue-rotate(288deg) brightness(102%) contrast(102%);"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Experiencias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Filosofía</a>
+                    </li>
+                    <li class="nav-item ms-lg-4 mt-3 mt-lg-0">
+                        <a class="btn btn-secondary-gou w-100" href="miembros.html">Login <span
+                                class="text-accent small ms-1">Wild Seekers</span></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="video-background">
+            <div
+                style="background-image: url('https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=2000&auto=format&fit=crop'); background-size: cover; background-position: center; width: 100%; height: 100%; position: absolute; top: 0; left: 0;">
+            </div>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <p class="brand-intro">join the movement</p>
+
+            <div class="dynamic-text-container">
+                <h1 id="dynamic-text" class="dynamic-text">Let's Gou.</h1><span class="typed-cursor">|</span>
+            </div>
+
+            <p class="hero-description mt-4">
+                Somos una comunidad de exploradores. Diseñamos viajes que desafían los límites, conectan personas
+                auténticas y generan un impacto positivo en el mundo.
+            </p>
+
+            <div class="d-flex gap-3 mt-4">
+                <a href="#destinations" class="btn btn-primary-gou">Descubrir Destinos</a>
+            </div>
+
+            <div class="scroll-indicator"
+                onclick="document.getElementById('destinations').scrollIntoView({behavior: 'smooth'})">
+                <span>Explora</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations-section" id="destinations">
+        <div class="container-fluid px-0">
+            <div class="section-header text-center">
+                <p class="section-subtitle">Aventuras de Impacto</p>
+                <h2 class="section-title">Nuestros Destinos</h2>
+            </div>
+
+            <div class="destinations-grid">
+
+                <!-- Destination 1: Costa Rica -->
+                <a href="destino-costa-rica.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1590001155093-a3c66ab0c3ff?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Costa Rica</h3>
+                        <p class="destination-subtitle">Puerto Viejo</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Limpieza de Playa y Conservación Costera
+                            </p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 2: Bali Adventure -->
+                <a href="destino-bali-adventure.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Bali</h3>
+                        <p class="destination-subtitle">Adventure</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Mostrar lo mejor de Bali e inmersión
+                                cultural profunda.</p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 3: Cozumel -->
+                <a href="destino-cozumel.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1544551763-8dd44758c2dd?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Cozumel</h3>
+                        <p class="destination-subtitle">México</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Conservación y Protección del Arrecife
+                                Mesoamericano.</p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 4: Punta Zicatela -->
+                <a href="destino-punta-zicatela.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Oaxaca</h3>
+                        <p class="destination-subtitle">Punta Zicatela</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Inmersión Cultural y Conservación
+                                Ambiental.</p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 5: Bali Voluntariado -->
+                <a href="destino-bali-voluntariado.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1503327431567-3ab5e6e79140?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Bali</h3>
+                        <p class="destination-subtitle">Voluntariado</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Desarrollo Infantil. Talleres Educativos de
+                                Inglés y Deportes.</p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 6: Nusa Penida -->
+                <a href="destino-nusa-penida.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Nusa Penida</h3>
+                        <p class="destination-subtitle">Indonesia</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Conservación y Rehabilitación de Tortugas
+                                Marinas.</p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 7: Hua Hin -->
+                <a href="destino-hua-hin.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Hua Hin</h3>
+                        <p class="destination-subtitle">Tailandia</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Culture Week e Inmersión Cultural profunda.
+                            </p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Destination 8: Chiang Mai -->
+                <a href="destino-chiang-mai.html" class="destination-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?q=80&w=1000&auto=format&fit=crop'); display: block;">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <h3 class="destination-title">Chiang Mai</h3>
+                        <p class="destination-subtitle">Tailandia</p>
+
+                        <div class="hover-details">
+                            <p class="impact-text"><strong>Impacto:</strong> Elephant Experience y colaboración en
+                                Santuario Ético.</p>
+                            <span class="btn-reserva">Ver Detalles</span>
+                        </div>
+                    </div>
+                </a>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container pb-4">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <a href="#" class="footer-logo"><img src="img/TGC.webp" alt="The Gou Club Logo" class="footer-brand-logo"></a>
+                    <p class="footer-tagline">Bold, Free, Wanderous.</p>
+                    <p class="text-white-50 small mt-4" style="max-width: 300px;">
+                        Creamos experiencias de viaje inmersivas que buscan dejar un impacto positivo en las comunidades
+                        locales y el medio ambiente.
+                    </p>
+                </div>
+
+                <div class="col-lg-3 offset-lg-1">
+                    <h5 class="mb-4 text-white">Explora</h5>
+                    <ul class="footer-links">
+                        <li><a href="#destinations">Destinos</a></li>
+                        <li><a href="#">Nuestro Impacto</a></li>
+                        <li><a href="#">Comunidad</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5 class="mb-4 text-white">Miembros</h5>
+                    <ul class="footer-links">
+                        <li><a href="miembros.html">Portal Wild Seekers</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2026 The Gou Club. Todos los derechos reservados.</p>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-white-50 text-decoration-none">IG</a>
+                    <a href="#" class="text-white-50 text-decoration-none">FB</a>
+                    <a href="#" class="text-white-50 text-decoration-none">TK</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
